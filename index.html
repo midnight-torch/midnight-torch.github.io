@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midnight Torch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a reference document, calm and formal
+   IDEA the brand's night card: gold torch on near-black, legal text on a quiet page
+   PICTURE the torch seal in the header band
+   COLOUR night #16130F band, gold #C9A55A, cream ground for reading
+   TYPE Cinzel display + Inter text
+   LAYOUT header band with seal and nav; then two document sections in one 760px column */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#16130f);--ink:light-dark(#1d1a15,#eadbb8);--muted:light-dark(#5b5246,#b9ab8c);--rule:light-dark(#e4dccb,#3a3227);--gold:light-dark(#8a6a2c,#e7c27a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{background:#16130f;color:#eadbb8;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem);padding-bottom:2rem}
+.top{max-width:760px;margin:0 auto;display:flex;gap:20px;align-items:center}
+.seal{width:84px;height:84px;flex:none}
+h1{font:700 clamp(30px,5vw,44px)/1.05 Cinzel,serif;letter-spacing:-.01em;margin:0}
+.sub{margin:.35rem 0 0;color:#c9a55a}
+nav{max-width:760px;margin:1.5rem auto 0;display:flex;flex-wrap:wrap;gap:10px}
+nav a{color:#16130f;background:#c9a55a;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:6px}
+nav a:hover{background:#e7c27a}
+main{max-width:760px;margin:0 auto;padding-block:2rem 4rem}
+section{padding-top:1.5rem;border-top:1px solid var(--rule);margin-top:2rem}
+section:first-child{border-top:0;margin-top:0}
+h2{font:700 clamp(24px,3.5vw,32px)/1.1 Cinzel,serif;margin:0 0 .25rem;color:var(--ink)}
+h3{font-size:17px;margin:1.6rem 0 .3rem}
+.meta{color:var(--muted);font-size:14px;margin:0 0 1rem}
+p,li{max-width:68ch}
+a{color:var(--gold)}
+.pt{margin-top:1.5rem;padding:1rem 1.2rem;border:1px solid var(--rule);border-radius:8px}
+.pt h3{margin-top:0}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--rule);padding-block:1.5rem}
+footer div{max-width:760px;margin:0 auto}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="top">
+    <svg class="seal" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="46" fill="none" stroke="#C9A55A" stroke-width="4"/>
+      <circle cx="50" cy="50" r="38" fill="none" stroke="#C9A55A" stroke-width="1.5"/>
+      <path d="M50 18c-4 9-13 15-13 28a13 13 0 0 0 26 0c0-6-3-10-6-14 0 5-2 8-5 9 2-8 0-16-2-23z" fill="#E7C27A"/>
+      <path d="M43 64h14l-3 18h-8z" fill="#C9A55A"/>
+    </svg>
+    <div>
+      <h1>Midnight Torch</h1>
+      <p class="sub">Tocha da Meia-Noite · Stories for life</p>
+    </div>
+  </div>
+  <nav><a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a></nav>
+</header>
+
+<main class="band">
+  <section id="about">
+    <h2>About</h2>
+    <p>Midnight Torch is a faceless storytelling channel on YouTube, Instagram and TikTok. It publishes short animated videos about myths, philosophers, Bible passages and real stories of resilience, with sources in every description. Animation and narration are made with AI and every script is reviewed by a person.</p>
+    <p><strong>Midnight Torch Publisher</strong> is the channel's own internal tool. It uploads videos that the channel owner has already approved to the channel's own accounts (@midnight.torch on TikTok). It is not offered to other users.</p>
+    <p>Contact: torchmidnight@gmail.com</p>
+  </section>
+
+  <section id="terms">
+    <h2>Terms of Service</h2>
+    <p class="meta">Last updated: November 30, 2026</p>
+    <h3>1. Who may use it</h3>
+    <p>Midnight Torch Publisher is used only by the owner of the Midnight Torch channel to publish to the channel's own social media accounts. No public sign-up is available.</p>
+    <h3>2. What it does</h3>
+    <p>The tool uploads finished videos, with their captions, to the connected account through the official APIs of each platform. Every video is approved by the owner before it is sent. All content is labelled as AI-generated.</p>
+    <h3>3. Platform rules</h3>
+    <p>Use of the tool is subject to the terms and community guidelines of each platform, including the TikTok Terms of Service and Community Guidelines. The tool does not like, comment, follow or interact with other accounts.</p>
+    <h3>4. Content</h3>
+    <p>The channel owner is responsible for all content published. Stories are presented with verifiable sources; invented facts are never presented as real.</p>
+    <h3>5. No warranty</h3>
+    <p>The tool is provided as is, for the channel's internal use, without warranties of any kind.</p>
+    <h3>6. Changes and contact</h3>
+    <p>These terms may change; the date above shows the latest version. Questions: torchmidnight@gmail.com.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="meta">Last updated: November 30, 2026</p>
+    <h3>What we collect</h3>
+    <p>When the channel owner connects an account, the platform returns an access token and basic account information (such as the account ID and username). Nothing is collected from viewers or from any other user.</p>
+    <h3>How we use it</h3>
+    <p>The token is used only to publish the channel's approved videos and to read the result of each post. It is not used for advertising, profiling or any other purpose.</p>
+    <h3>Where it is stored</h3>
+    <p>Tokens are stored only on the owner's own computer, in a private configuration file that is never published or shared. No database or third-party server holds them.</p>
+    <h3>Sharing</h3>
+    <p>We do not sell, rent or share any data with third parties.</p>
+    <h3>Retention and deletion</h3>
+    <p>Data is kept only while the account stays connected. The owner can revoke access at any time in the platform's settings (on TikTok: Settings and privacy → Security → Manage app permissions), which invalidates the token; the local copy is then deleted. To request deletion, write to torchmidnight@gmail.com.</p>
+    <h3>Children</h3>
+    <p>The tool is not directed to children and is not used by them.</p>
+    <h3>Contact</h3>
+    <p>torchmidnight@gmail.com</p>
+
+    <div class="pt">
+      <h3>Resumo em português</h3>
+      <p>O Midnight Torch Publicador é a ferramenta interna do próprio canal. Ela só publica vídeos já aprovados pelo dono nas contas do próprio canal, pelas APIs oficiais, sempre com o rótulo de IA. Guarda apenas o token de acesso da conta conectada, no computador do dono; não coleta dados de espectadores nem compartilha nada com terceiros. O acesso pode ser revogado a qualquer momento nas configurações da plataforma. Contato: torchmidnight@gmail.com.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="band"><div>© 2026 Midnight Torch · Tocha da Meia-Noite · torchmidnight@gmail.com</div></footer>
+</body>
+</html>
