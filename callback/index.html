@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midnight Torch</title>
+<style>body{margin:0;background:#16130f;color:#eadbb8;font:16px/1.5 system-ui,sans-serif;padding:40px 16px;text-align:center}a{color:#e7c27a}</style>
+</head>
+<body>
+<p id="m">Returning to Midnight Torch Publisher…</p>
+<script>
+// Login Kit (web) returns here; the publisher runs on the owner's computer, so hand the result to it.
+var q = location.search;
+if (q) { location.replace("http://localhost:3455/callback/" + q); }
+else { document.getElementById("m").innerHTML = 'Nothing to do here. <a href="/">Midnight Torch</a>'; }
+</script>
+</body>
+</html>
